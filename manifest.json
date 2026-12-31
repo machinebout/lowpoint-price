@@ -1,0 +1,10 @@
+{
+  "id": "lowpoint-price",
+  "name": "Lowpoint Price",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "See what a price increase or a discount does to profit: how many sales you can lose, or must add, to keep the same profit.",
+  "author": "Machine Bout",
+  "authorUrl": "https://github.com/machinebout",
+  "isDesktopOnly": false
+}
