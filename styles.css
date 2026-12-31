@@ -1,0 +1,17 @@
+.lpr-box { border: 1px solid var(--background-modifier-border); border-radius: 8px; padding: 12px 14px; }
+.lpr-big { font-size: 1.4em; font-weight: 600; }
+.lpr-lines { margin: 4px 0 8px; color: var(--text-muted); }
+.lpr-chart { width: 100%; height: auto; display: block; margin: 6px 0 6px; }
+.lpr-label { fill: var(--text-muted); font-size: 13px; }
+.lpr-val { fill: var(--text-normal, #dadada); font-size: 13px; font-weight: 600; }
+.lpr-bar { fill: var(--interactive-accent); }
+.lpr-bar.lpr-over { fill: var(--text-warning); }
+.lpr-current { stroke: var(--text-success); stroke-width: 2; stroke-dasharray: 5 4; }
+.lpr-table { width: 100%; border-collapse: collapse; font-size: var(--font-ui-small); margin-top: 6px; }
+.lpr-table th, .lpr-table td { padding: 3px 8px; text-align: right; border-bottom: 1px solid var(--background-modifier-border); }
+.lpr-table th:first-child, .lpr-table td:first-child { text-align: left; }
+.lpr-base td { font-weight: 600; }
+.lpr-note { color: var(--text-muted); font-size: var(--font-ui-smaller); margin-top: 6px; }
+.lpr-errors { color: var(--text-error); font-size: var(--font-ui-smaller); margin-top: 8px; }
+.lp-pro-bar { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.lp-pro-bar button { font-size: var(--font-ui-small); }
